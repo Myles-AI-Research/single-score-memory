@@ -1,0 +1,923 @@
+mode,encoder,memory,eta,seed,q,input,target,answer
+0,raw,outer,0.0,1101,0,find Yuki's denim patch for me,1,-1
+0,raw,outer,0.0,1101,1,find Elise's satin scarf for me,1,0
+0,raw,outer,0.0,1101,2,where is Elise's linen sash now,1,0
+0,raw,outer,0.05,1101,0,find Yuki's denim patch for me,1,-1
+0,raw,outer,0.05,1101,1,find Elise's satin scarf for me,1,-1
+0,raw,outer,0.05,1101,2,where is Elise's linen sash now,1,0
+0,raw,triple,0.0,1102,0,check Omar's linen sash please,1,-1
+0,raw,triple,0.0,1102,1,find Hana's wool sash for me,-1,0
+0,raw,triple,0.0,1102,2,where is Zoya's wool patch now,1,-1
+0,raw,triple,0.05,1102,0,check Omar's linen sash please,1,0
+0,raw,triple,0.05,1102,1,find Hana's wool sash for me,-1,0
+0,raw,triple,0.05,1102,2,where is Zoya's wool patch now,1,-1
+0,raw,pair,0.0,1110,3,find Zoya's denim patch for me,1,-1
+0,raw,pair,0.0,1110,4,where is Omar's satin patch now,1,-1
+0,raw,pair,0.0,1110,5,check Elise's wool scarf please,-1,0
+0,raw,pair,0.05,1114,0,please locate Zoya's wool sash,-1,0
+0,raw,pair,0.05,1114,1,check Yuki's satin sash please,-1,1
+0,raw,pair,0.05,1114,3,check Nora's denim scarf please,1,0
+0,raw,offset,0.0,1115,0,please locate Felix's satin patch,1,0
+0,raw,offset,0.0,1115,1,check Hana's satin sash please,-1,0
+0,raw,offset,0.0,1115,2,check Dara's linen scarf please,-1,1
+0,raw,offset,0.05,1101,0,find Yuki's denim patch for me,1,-1
+0,raw,offset,0.05,1101,1,find Elise's satin scarf for me,1,-1
+0,raw,offset,0.05,1101,2,where is Elise's linen sash now,1,-1
+0,raw,dense,0.0,1106,0,please locate Dara's satin sash,1,0
+0,raw,dense,0.0,1106,1,where is Elise's linen sash now,-1,0
+0,raw,dense,0.0,1106,2,find Leon's wool scarf for me,1,0
+0,raw,dense,0.05,1103,0,where is Dara's linen sash now,1,0
+0,raw,dense,0.05,1103,1,find Zoya's linen scarf for me,-1,1
+0,raw,dense,0.05,1103,2,check Remi's linen scarf please,1,-1
+0,raw,delta,0.0,1103,0,where is Dara's linen sash now,1,0
+0,raw,delta,0.0,1103,1,find Zoya's linen scarf for me,-1,0
+0,raw,delta,0.0,1103,2,check Remi's linen scarf please,1,0
+0,raw,delta,0.05,1106,1,where is Elise's linen sash now,-1,0
+0,raw,delta,0.05,1106,2,find Leon's wool scarf for me,1,0
+0,raw,delta,0.05,1106,3,where is Yuki's denim sash now,1,0
+0,raw,gate,0.0,1103,0,where is Dara's linen sash now,1,0
+0,raw,gate,0.0,1103,1,find Zoya's linen scarf for me,-1,0
+0,raw,gate,0.0,1103,2,check Remi's linen scarf please,1,0
+0,raw,gate,0.05,1108,0,find Omar's denim sash for me,1,0
+0,raw,gate,0.05,1108,1,please locate Felix's wool scarf,1,0
+0,raw,gate,0.05,1108,2,where is Hana's satin scarf now,-1,0
+0,raw,slot,0.0,1112,2,find Remi's denim patch for me,-1,1
+0,raw,slot,0.0,1112,3,please locate Elise's denim patch,-1,0
+0,raw,slot,0.0,1112,4,find Leon's satin scarf for me,1,-1
+0,raw,slot,0.05,1110,0,please locate Nora's denim scarf,1,0
+0,raw,slot,0.05,1110,3,find Zoya's denim patch for me,1,0
+0,raw,slot,0.05,1110,5,check Elise's wool scarf please,-1,1
+0,raw,short,0.0,1116,2,check Hana's wool sash please,-1,1
+0,raw,short,0.0,1116,3,please locate Leon's satin patch,-1,1
+0,raw,short,0.0,1116,4,please locate Fiona's linen patch,-1,1
+0,raw,short,0.05,1116,1,check Fiona's linen scarf please,-1,1
+0,raw,short,0.05,1116,2,check Hana's wool sash please,-1,1
+0,raw,short,0.05,1116,3,please locate Leon's satin patch,-1,0
+0,raw,recent,0.0,1113,0,find Fiona's denim sash for me,1,-1
+0,raw,recent,0.0,1113,2,find Dara's denim scarf for me,-1,1
+0,raw,recent,0.0,1113,4,where is Yuki's satin patch now,-1,0
+0,raw,recent,0.05,1113,0,find Fiona's denim sash for me,1,0
+0,raw,recent,0.05,1113,2,find Dara's denim scarf for me,-1,0
+0,raw,recent,0.05,1113,3,check Nora's denim patch please,1,0
+0,raw,exact,0.0,1101,0,find Yuki's denim patch for me,1,0
+0,raw,exact,0.0,1101,1,find Elise's satin scarf for me,1,0
+0,raw,exact,0.0,1101,2,where is Elise's linen sash now,1,0
+0,raw,exact,0.05,1101,0,find Yuki's denim patch for me,1,0
+0,raw,exact,0.05,1101,1,find Elise's satin scarf for me,1,0
+0,raw,exact,0.05,1101,2,where is Elise's linen sash now,1,0
+0,center,outer,0.0,1113,0,find Fiona's denim sash for me,1,0
+0,center,outer,0.0,1113,1,where is Elise's satin patch now,-1,1
+0,center,outer,0.0,1113,2,find Dara's denim scarf for me,-1,1
+0,center,outer,0.05,1106,1,where is Elise's linen sash now,-1,0
+0,center,outer,0.05,1106,2,find Leon's wool scarf for me,1,-1
+0,center,outer,0.05,1106,3,where is Yuki's denim sash now,1,0
+0,center,triple,0.0,1108,0,find Omar's denim sash for me,1,0
+0,center,triple,0.0,1108,1,please locate Felix's wool scarf,1,0
+0,center,triple,0.0,1108,3,find Leon's linen patch for me,-1,0
+0,center,triple,0.05,1108,0,find Omar's denim sash for me,1,0
+0,center,triple,0.05,1108,1,please locate Felix's wool scarf,1,0
+0,center,triple,0.05,1108,3,find Leon's linen patch for me,-1,0
+0,center,pair,0.0,1108,0,find Omar's denim sash for me,1,0
+0,center,pair,0.0,1108,1,please locate Felix's wool scarf,1,0
+0,center,pair,0.0,1108,3,find Leon's linen patch for me,-1,1
+0,center,pair,0.05,1106,0,please locate Dara's satin sash,1,0
+0,center,pair,0.05,1106,1,where is Elise's linen sash now,-1,1
+0,center,pair,0.05,1106,2,find Leon's wool scarf for me,1,0
+0,center,offset,0.0,1106,0,please locate Dara's satin sash,1,0
+0,center,offset,0.0,1106,1,where is Elise's linen sash now,-1,1
+0,center,offset,0.0,1106,2,find Leon's wool scarf for me,1,-1
+0,center,offset,0.05,1108,0,find Omar's denim sash for me,1,-1
+0,center,offset,0.05,1108,1,please locate Felix's wool scarf,1,0
+0,center,offset,0.05,1108,5,where is Felix's linen scarf now,-1,0
+0,center,dense,0.0,1106,0,please locate Dara's satin sash,1,0
+0,center,dense,0.0,1106,1,where is Elise's linen sash now,-1,0
+0,center,dense,0.0,1106,2,find Leon's wool scarf for me,1,-1
+0,center,dense,0.05,1106,0,please locate Dara's satin sash,1,-1
+0,center,dense,0.05,1106,2,find Leon's wool scarf for me,1,0
+0,center,dense,0.05,1106,4,please locate Fiona's wool sash,-1,0
+0,center,delta,0.0,1106,1,where is Elise's linen sash now,-1,0
+0,center,delta,0.0,1106,2,find Leon's wool scarf for me,1,-1
+0,center,delta,0.0,1106,3,where is Yuki's denim sash now,1,-1
+0,center,delta,0.05,1101,0,find Yuki's denim patch for me,1,-1
+0,center,delta,0.05,1101,1,find Elise's satin scarf for me,1,-1
+0,center,delta,0.05,1101,2,where is Elise's linen sash now,1,0
+0,center,gate,0.0,1106,1,where is Elise's linen sash now,-1,0
+0,center,gate,0.0,1106,2,find Leon's wool scarf for me,1,-1
+0,center,gate,0.0,1106,3,where is Yuki's denim sash now,1,-1
+0,center,gate,0.05,1106,0,please locate Dara's satin sash,1,0
+0,center,gate,0.05,1106,1,where is Elise's linen sash now,-1,0
+0,center,gate,0.05,1106,2,find Leon's wool scarf for me,1,-1
+0,center,slot,0.0,1113,0,find Fiona's denim sash for me,1,-1
+0,center,slot,0.0,1113,2,find Dara's denim scarf for me,-1,0
+0,center,slot,0.0,1113,5,check Nora's denim scarf please,1,-1
+0,center,slot,0.05,1113,0,find Fiona's denim sash for me,1,-1
+0,center,slot,0.05,1113,2,find Dara's denim scarf for me,-1,0
+0,center,slot,0.05,1113,5,check Nora's denim scarf please,1,-1
+0,center,short,0.0,1102,0,check Omar's linen sash please,1,-1
+0,center,short,0.0,1102,1,find Hana's wool sash for me,-1,1
+0,center,short,0.0,1102,2,where is Zoya's wool patch now,1,-1
+0,center,short,0.05,1108,0,find Omar's denim sash for me,1,-1
+0,center,short,0.05,1108,1,please locate Felix's wool scarf,1,-1
+0,center,short,0.05,1108,3,find Leon's linen patch for me,-1,0
+0,center,recent,0.0,1113,0,find Fiona's denim sash for me,1,-1
+0,center,recent,0.0,1113,2,find Dara's denim scarf for me,-1,0
+0,center,recent,0.0,1113,5,check Nora's denim scarf please,1,-1
+0,center,recent,0.05,1113,0,find Fiona's denim sash for me,1,-1
+0,center,recent,0.05,1113,2,find Dara's denim scarf for me,-1,0
+0,center,recent,0.05,1113,5,check Nora's denim scarf please,1,-1
+0,center,exact,0.0,1101,0,find Yuki's denim patch for me,1,0
+0,center,exact,0.0,1101,1,find Elise's satin scarf for me,1,0
+0,center,exact,0.0,1101,2,where is Elise's linen sash now,1,0
+0,center,exact,0.05,1101,0,find Yuki's denim patch for me,1,0
+0,center,exact,0.05,1101,1,find Elise's satin scarf for me,1,0
+0,center,exact,0.05,1101,2,where is Elise's linen sash now,1,0
+0,learned,outer,0.0,1104,1,check Hana's wool patch please,1,0
+0,learned,outer,0.0,1104,2,check Zoya's linen scarf please,-1,0
+0,learned,outer,0.0,1104,5,check Elise's linen patch please,1,0
+0,learned,outer,0.05,1104,1,check Hana's wool patch please,1,0
+0,learned,outer,0.05,1104,2,check Zoya's linen scarf please,-1,0
+0,learned,outer,0.05,1104,5,check Elise's linen patch please,1,0
+0,learned,triple,0.0,1103,2,check Remi's linen scarf please,1,0
+0,learned,triple,0.0,1103,3,check Elise's wool patch please,-1,0
+0,learned,triple,0.0,1103,4,check Yuki's denim patch please,-1,0
+0,learned,triple,0.05,1103,2,check Remi's linen scarf please,1,0
+0,learned,triple,0.05,1103,3,check Elise's wool patch please,-1,0
+0,learned,triple,0.05,1103,4,check Yuki's denim patch please,-1,0
+0,learned,pair,0.0,1104,1,check Hana's wool patch please,1,0
+0,learned,pair,0.0,1104,2,check Zoya's linen scarf please,-1,0
+0,learned,pair,0.0,1104,5,check Elise's linen patch please,1,0
+0,learned,pair,0.05,1104,1,check Hana's wool patch please,1,0
+0,learned,pair,0.05,1104,2,check Zoya's linen scarf please,-1,0
+0,learned,pair,0.05,1104,5,check Elise's linen patch please,1,0
+0,learned,offset,0.0,1115,1,check Hana's satin sash please,-1,1
+0,learned,offset,0.0,1115,2,check Dara's linen scarf please,-1,0
+0,learned,offset,0.0,1115,6,check Fiona's linen scarf please,1,0
+0,learned,offset,0.05,1107,0,where is Fiona's linen sash now,1,0
+0,learned,offset,0.05,1107,3,check Felix's wool scarf please,1,-1
+0,learned,offset,0.05,1107,6,check Omar's wool sash please,1,-1
+0,learned,dense,0.0,1105,1,check Fiona's satin patch please,1,0
+0,learned,dense,0.0,1105,2,check Hana's satin patch please,1,0
+0,learned,dense,0.0,1105,3,check Saul's satin patch please,1,0
+0,learned,dense,0.05,1103,2,check Remi's linen scarf please,1,0
+0,learned,dense,0.05,1103,3,check Elise's wool patch please,-1,0
+0,learned,dense,0.05,1103,4,check Yuki's denim patch please,-1,0
+0,learned,delta,0.0,1112,5,check Hana's satin sash please,-1,0
+0,learned,delta,0.0,1112,6,check Dara's satin sash please,1,0
+0,learned,delta,0.0,1112,9,check Elise's denim sash please,-1,0
+0,learned,delta,0.05,1115,1,check Hana's satin sash please,-1,0
+0,learned,delta,0.05,1115,2,check Dara's linen scarf please,-1,0
+0,learned,delta,0.05,1115,3,check Saul's wool scarf please,1,0
+0,learned,gate,0.0,1103,2,check Remi's linen scarf please,1,0
+0,learned,gate,0.0,1103,3,check Elise's wool patch please,-1,0
+0,learned,gate,0.0,1103,4,check Yuki's denim patch please,-1,0
+0,learned,gate,0.05,1115,1,check Hana's satin sash please,-1,0
+0,learned,gate,0.05,1115,2,check Dara's linen scarf please,-1,0
+0,learned,gate,0.05,1115,3,check Saul's wool scarf please,1,0
+0,learned,slot,0.0,1104,1,check Hana's wool patch please,1,0
+0,learned,slot,0.0,1104,2,check Zoya's linen scarf please,-1,0
+0,learned,slot,0.0,1104,5,check Elise's linen patch please,1,0
+0,learned,slot,0.05,1104,1,check Hana's wool patch please,1,0
+0,learned,slot,0.05,1104,2,check Zoya's linen scarf please,-1,0
+0,learned,slot,0.05,1104,5,check Elise's linen patch please,1,0
+0,learned,short,0.0,1104,1,check Hana's wool patch please,1,0
+0,learned,short,0.0,1104,2,check Zoya's linen scarf please,-1,0
+0,learned,short,0.0,1104,5,check Elise's linen patch please,1,0
+0,learned,short,0.05,1104,1,check Hana's wool patch please,1,0
+0,learned,short,0.05,1104,2,check Zoya's linen scarf please,-1,0
+0,learned,short,0.05,1104,5,check Elise's linen patch please,1,0
+0,learned,recent,0.0,1104,1,check Hana's wool patch please,1,0
+0,learned,recent,0.0,1104,2,check Zoya's linen scarf please,-1,0
+0,learned,recent,0.0,1104,5,check Elise's linen patch please,1,0
+0,learned,recent,0.05,1104,1,check Hana's wool patch please,1,0
+0,learned,recent,0.05,1104,2,check Zoya's linen scarf please,-1,0
+0,learned,recent,0.05,1104,5,check Elise's linen patch please,1,0
+0,learned,exact,0.0,1104,1,check Hana's wool patch please,1,0
+0,learned,exact,0.0,1104,2,check Zoya's linen scarf please,-1,0
+0,learned,exact,0.0,1104,5,check Elise's linen patch please,1,0
+0,learned,exact,0.05,1104,1,check Hana's wool patch please,1,0
+0,learned,exact,0.05,1104,2,check Zoya's linen scarf please,-1,0
+0,learned,exact,0.05,1104,5,check Elise's linen patch please,1,0
+0,canonical,outer,0.0,1110,27,please locate Elise's linen sash,1,0
+0,canonical,outer,0.0,1110,31,where is Elise's wool sash now,0,1
+0,canonical,outer,0.0,1110,48,check Elise's wool scarf please if east then check Elise's denim patch please otherwise where is Elise's linen sash now,1,0
+0,canonical,outer,0.05,1110,27,please locate Elise's linen sash,1,0
+0,canonical,outer,0.05,1110,48,check Elise's wool scarf please if east then check Elise's denim patch please otherwise where is Elise's linen sash now,1,0
+0,canonical,outer,0.05,1110,50,please locate Felix's denim sash if east then find Hana's linen sash for me otherwise find Elise's linen sash for me,1,0
+0,canonical,triple,0.0,1108,37,please locate Nora's linen scarf,0,1
+0,canonical,triple,0.05,1103,26,please locate Remi's linen patch,1,0
+0,canonical,triple,0.05,1103,48,find Remi's linen patch for me if east then check Zoya's denim patch please otherwise check Elise's wool patch please,1,0
+0,canonical,pair,0.0,1109,13,where is Saul's satin scarf now,1,0
+0,canonical,pair,0.0,1109,27,where is Fiona's denim sash now,1,0
+0,canonical,pair,0.0,1109,29,check Leon's linen sash please,-1,0
+0,canonical,pair,0.05,1110,27,please locate Elise's linen sash,1,0
+0,canonical,pair,0.05,1110,33,please locate Omar's satin sash,0,-1
+0,canonical,pair,0.05,1110,48,check Elise's wool scarf please if east then check Elise's denim patch please otherwise where is Elise's linen sash now,1,0
+0,canonical,offset,0.0,1111,5,find Nora's denim sash for me,-1,0
+0,canonical,offset,0.0,1111,26,please locate Leon's satin sash,1,0
+0,canonical,offset,0.0,1111,30,where is Zoya's wool patch now,0,1
+0,canonical,offset,0.05,1111,5,find Nora's denim sash for me,-1,0
+0,canonical,offset,0.05,1111,26,please locate Leon's satin sash,1,0
+0,canonical,offset,0.05,1111,30,where is Zoya's wool patch now,0,1
+0,canonical,dense,0.0,1112,32,find Leon's linen patch for me,0,1
+0,canonical,dense,0.05,1116,39,find Zoya's linen scarf for me,0,1
+0,canonical,delta,0.0,1116,4,please locate Fiona's linen patch,-1,0
+0,canonical,delta,0.0,1116,30,check Felix's denim scarf please,0,1
+0,canonical,delta,0.0,1116,32,where is Zoya's denim patch now,0,-1
+0,canonical,delta,0.05,1110,26,check Zoya's wool sash please,-1,0
+0,canonical,delta,0.05,1110,27,please locate Elise's linen sash,1,0
+0,canonical,delta,0.05,1110,29,where is Hana's linen sash now,-1,0
+0,canonical,gate,0.0,1110,26,check Zoya's wool sash please,-1,0
+0,canonical,gate,0.0,1110,27,please locate Elise's linen sash,1,0
+0,canonical,gate,0.0,1110,29,where is Hana's linen sash now,-1,0
+0,canonical,gate,0.05,1110,26,check Zoya's wool sash please,-1,0
+0,canonical,gate,0.05,1110,27,please locate Elise's linen sash,1,0
+0,canonical,gate,0.05,1110,29,where is Hana's linen sash now,-1,0
+0,canonical,slot,0.0,1104,30,where is Leon's satin scarf now,0,-1
+0,canonical,short,0.05,1113,0,find Fiona's denim sash for me,1,0
+0,canonical,short,0.05,1113,53,check Fiona's denim sash please if east then where is Elise's satin sash now otherwise where is Dara's denim scarf now,1,0
+0,canonical,recent,0.0,1107,36,please locate Felix's wool patch,0,1
+1,raw,outer,0.0,1104,0,please locate the linen sash for Leon,-1,1
+1,raw,outer,0.0,1104,1,check the wool patch for Hana please,1,-1
+1,raw,outer,0.0,1104,2,check the linen scarf for Zoya please,-1,0
+1,raw,outer,0.05,1104,0,please locate the linen sash for Leon,-1,1
+1,raw,outer,0.05,1104,1,check the wool patch for Hana please,1,-1
+1,raw,outer,0.05,1104,2,check the linen scarf for Zoya please,-1,0
+1,raw,triple,0.0,1116,0,find the satin sash for Fiona for me,1,0
+1,raw,triple,0.0,1116,2,check the wool sash for Hana please,-1,0
+1,raw,triple,0.0,1116,4,please locate the linen patch for Fiona,-1,0
+1,raw,triple,0.05,1113,0,find the denim sash for Fiona for me,1,0
+1,raw,triple,0.05,1113,1,where is the satin patch for Elise now,-1,0
+1,raw,triple,0.05,1113,2,find the denim scarf for Dara for me,-1,0
+1,raw,pair,0.0,1114,0,please locate the wool sash for Zoya,-1,0
+1,raw,pair,0.0,1114,1,check the satin sash for Yuki please,-1,0
+1,raw,pair,0.0,1114,2,find the linen patch for Leon for me,1,0
+1,raw,pair,0.05,1110,0,please locate the denim scarf for Nora,1,0
+1,raw,pair,0.05,1110,1,please locate the wool patch for Felix,-1,0
+1,raw,pair,0.05,1110,3,find the denim patch for Zoya for me,1,0
+1,raw,offset,0.0,1114,0,please locate the wool sash for Zoya,-1,0
+1,raw,offset,0.0,1114,2,find the linen patch for Leon for me,1,0
+1,raw,offset,0.0,1114,3,check the denim scarf for Nora please,1,-1
+1,raw,offset,0.05,1110,0,please locate the denim scarf for Nora,1,0
+1,raw,offset,0.05,1110,1,please locate the wool patch for Felix,-1,0
+1,raw,offset,0.05,1110,2,check the satin patch for Saul please,1,0
+1,raw,dense,0.0,1101,0,find the denim patch for Yuki for me,1,-1
+1,raw,dense,0.0,1101,1,find the satin scarf for Elise for me,1,-1
+1,raw,dense,0.0,1101,2,where is the linen sash for Elise now,1,-1
+1,raw,dense,0.05,1101,0,find the denim patch for Yuki for me,1,-1
+1,raw,dense,0.05,1101,1,find the satin scarf for Elise for me,1,-1
+1,raw,dense,0.05,1101,2,where is the linen sash for Elise now,1,0
+1,raw,delta,0.0,1101,0,find the denim patch for Yuki for me,1,0
+1,raw,delta,0.0,1101,2,where is the linen sash for Elise now,1,-1
+1,raw,delta,0.0,1101,3,where is the denim patch for Hana now,1,-1
+1,raw,delta,0.05,1104,0,please locate the linen sash for Leon,-1,0
+1,raw,delta,0.05,1104,1,check the wool patch for Hana please,1,-1
+1,raw,delta,0.05,1104,2,check the linen scarf for Zoya please,-1,1
+1,raw,gate,0.0,1101,0,find the denim patch for Yuki for me,1,0
+1,raw,gate,0.0,1101,2,where is the linen sash for Elise now,1,-1
+1,raw,gate,0.0,1101,3,where is the denim patch for Hana now,1,-1
+1,raw,gate,0.05,1104,0,please locate the linen sash for Leon,-1,0
+1,raw,gate,0.05,1104,1,check the wool patch for Hana please,1,-1
+1,raw,gate,0.05,1104,2,check the linen scarf for Zoya please,-1,0
+1,raw,slot,0.0,1104,0,please locate the linen sash for Leon,-1,0
+1,raw,slot,0.0,1104,1,check the wool patch for Hana please,1,0
+1,raw,slot,0.0,1104,2,check the linen scarf for Zoya please,-1,0
+1,raw,slot,0.05,1116,0,find the satin sash for Fiona for me,1,0
+1,raw,slot,0.05,1116,1,check the linen scarf for Fiona please,-1,0
+1,raw,slot,0.05,1116,2,check the wool sash for Hana please,-1,0
+1,raw,short,0.0,1101,0,find the denim patch for Yuki for me,1,0
+1,raw,short,0.0,1101,1,find the satin scarf for Elise for me,1,0
+1,raw,short,0.0,1101,2,where is the linen sash for Elise now,1,0
+1,raw,short,0.05,1101,0,find the denim patch for Yuki for me,1,0
+1,raw,short,0.05,1101,1,find the satin scarf for Elise for me,1,0
+1,raw,short,0.05,1101,2,where is the linen sash for Elise now,1,-1
+1,raw,recent,0.0,1106,2,find the wool scarf for Leon for me,1,-1
+1,raw,recent,0.0,1106,4,please locate the wool sash for Fiona,-1,1
+1,raw,recent,0.0,1106,5,please locate the satin sash for Saul,-1,1
+1,raw,recent,0.05,1106,2,find the wool scarf for Leon for me,1,-1
+1,raw,recent,0.05,1106,4,please locate the wool sash for Fiona,-1,1
+1,raw,recent,0.05,1106,5,please locate the satin sash for Saul,-1,1
+1,raw,exact,0.0,1101,0,find the denim patch for Yuki for me,1,0
+1,raw,exact,0.0,1101,1,find the satin scarf for Elise for me,1,0
+1,raw,exact,0.0,1101,2,where is the linen sash for Elise now,1,0
+1,raw,exact,0.05,1101,0,find the denim patch for Yuki for me,1,0
+1,raw,exact,0.05,1101,1,find the satin scarf for Elise for me,1,0
+1,raw,exact,0.05,1101,2,where is the linen sash for Elise now,1,0
+1,center,outer,0.0,1116,0,find the satin sash for Fiona for me,1,-1
+1,center,outer,0.0,1116,2,check the wool sash for Hana please,-1,0
+1,center,outer,0.0,1116,4,please locate the linen patch for Fiona,-1,1
+1,center,outer,0.05,1109,1,please locate the denim sash for Nora,-1,0
+1,center,outer,0.05,1109,2,find the wool scarf for Omar for me,-1,0
+1,center,outer,0.05,1109,3,where is the wool patch for Yuki now,1,0
+1,center,triple,0.0,1109,0,check the wool patch for Felix please,1,0
+1,center,triple,0.0,1109,1,please locate the denim sash for Nora,-1,1
+1,center,triple,0.0,1109,2,find the wool scarf for Omar for me,-1,1
+1,center,triple,0.05,1109,0,check the wool patch for Felix please,1,0
+1,center,triple,0.05,1109,1,please locate the denim sash for Nora,-1,1
+1,center,triple,0.05,1109,2,find the wool scarf for Omar for me,-1,1
+1,center,pair,0.0,1109,0,check the wool patch for Felix please,1,0
+1,center,pair,0.0,1109,1,please locate the denim sash for Nora,-1,0
+1,center,pair,0.0,1109,2,find the wool scarf for Omar for me,-1,0
+1,center,pair,0.05,1109,0,check the wool patch for Felix please,1,0
+1,center,pair,0.05,1109,1,please locate the denim sash for Nora,-1,0
+1,center,pair,0.05,1109,2,find the wool scarf for Omar for me,-1,0
+1,center,offset,0.0,1109,0,check the wool patch for Felix please,1,0
+1,center,offset,0.0,1109,2,find the wool scarf for Omar for me,-1,0
+1,center,offset,0.0,1109,3,where is the wool patch for Yuki now,1,-1
+1,center,offset,0.05,1109,0,check the wool patch for Felix please,1,0
+1,center,offset,0.05,1109,2,find the wool scarf for Omar for me,-1,0
+1,center,offset,0.05,1109,3,where is the wool patch for Yuki now,1,-1
+1,center,dense,0.0,1108,1,please locate the wool scarf for Felix,1,0
+1,center,dense,0.0,1108,2,where is the satin scarf for Hana now,-1,1
+1,center,dense,0.0,1108,4,check the denim sash for Hana please,1,0
+1,center,dense,0.05,1103,0,where is the linen sash for Dara now,1,0
+1,center,dense,0.05,1103,2,check the linen scarf for Remi please,1,0
+1,center,dense,0.05,1103,3,check the wool patch for Elise please,-1,0
+1,center,delta,0.0,1107,0,where is the linen sash for Fiona now,1,0
+1,center,delta,0.0,1107,2,find the denim sash for Fiona for me,1,-1
+1,center,delta,0.0,1107,3,check the wool scarf for Felix please,1,0
+1,center,delta,0.05,1108,0,find the denim sash for Omar for me,1,-1
+1,center,delta,0.05,1108,2,where is the satin scarf for Hana now,-1,0
+1,center,delta,0.05,1108,3,find the linen patch for Leon for me,-1,0
+1,center,gate,0.0,1108,0,find the denim sash for Omar for me,1,-1
+1,center,gate,0.0,1108,2,where is the satin scarf for Hana now,-1,0
+1,center,gate,0.0,1108,3,find the linen patch for Leon for me,-1,0
+1,center,gate,0.05,1108,0,find the denim sash for Omar for me,1,-1
+1,center,gate,0.05,1108,2,where is the satin scarf for Hana now,-1,0
+1,center,gate,0.05,1108,3,find the linen patch for Leon for me,-1,0
+1,center,slot,0.0,1109,0,check the wool patch for Felix please,1,-1
+1,center,slot,0.0,1109,2,find the wool scarf for Omar for me,-1,0
+1,center,slot,0.0,1109,3,where is the wool patch for Yuki now,1,-1
+1,center,slot,0.05,1115,1,check the satin sash for Hana please,-1,1
+1,center,slot,0.05,1115,2,check the linen scarf for Dara please,-1,1
+1,center,slot,0.05,1115,3,check the wool scarf for Saul please,1,-1
+1,center,short,0.0,1112,2,find the denim patch for Remi for me,-1,1
+1,center,short,0.0,1112,6,check the satin sash for Dara please,1,-1
+1,center,short,0.0,1112,10,where is the wool patch for Felix now,1,-1
+1,center,short,0.05,1115,0,please locate the satin patch for Felix,1,-1
+1,center,short,0.05,1115,2,check the linen scarf for Dara please,-1,1
+1,center,short,0.05,1115,3,check the wool scarf for Saul please,1,0
+1,center,recent,0.0,1104,1,check the wool patch for Hana please,1,-1
+1,center,recent,0.0,1104,2,check the linen scarf for Zoya please,-1,1
+1,center,recent,0.0,1104,3,find the denim patch for Dara for me,-1,0
+1,center,recent,0.05,1104,1,check the wool patch for Hana please,1,-1
+1,center,recent,0.05,1104,2,check the linen scarf for Zoya please,-1,1
+1,center,recent,0.05,1104,3,find the denim patch for Dara for me,-1,0
+1,center,exact,0.0,1101,0,find the denim patch for Yuki for me,1,0
+1,center,exact,0.0,1101,1,find the satin scarf for Elise for me,1,0
+1,center,exact,0.0,1101,2,where is the linen sash for Elise now,1,0
+1,center,exact,0.05,1101,0,find the denim patch for Yuki for me,1,0
+1,center,exact,0.05,1101,1,find the satin scarf for Elise for me,1,0
+1,center,exact,0.05,1101,2,where is the linen sash for Elise now,1,0
+1,learned,outer,0.0,1110,27,please locate the linen sash for Elise,1,0
+1,learned,outer,0.0,1110,31,where is the wool sash for Elise now,0,1
+1,learned,outer,0.0,1110,32,find the wool scarf for Yuki for me,0,1
+1,learned,outer,0.05,1110,27,please locate the linen sash for Elise,1,0
+1,learned,outer,0.05,1110,31,where is the wool sash for Elise now,0,1
+1,learned,outer,0.05,1110,32,find the wool scarf for Yuki for me,0,1
+1,learned,triple,0.0,1103,30,check the satin sash for Saul please,0,-1
+1,learned,triple,0.0,1103,31,check the satin scarf for Elise please,0,-1
+1,learned,triple,0.0,1103,33,where is the denim scarf for Dara now,0,-1
+1,learned,triple,0.05,1103,30,check the satin sash for Saul please,0,-1
+1,learned,triple,0.05,1103,31,check the satin scarf for Elise please,0,-1
+1,learned,triple,0.05,1103,33,where is the denim scarf for Dara now,0,-1
+1,learned,pair,0.0,1109,17,check the linen patch for Yuki please,1,0
+1,learned,pair,0.0,1109,27,where is the denim sash for Fiona now,1,0
+1,learned,pair,0.0,1109,29,check the linen sash for Leon please,-1,0
+1,learned,pair,0.05,1110,27,please locate the linen sash for Elise,1,0
+1,learned,pair,0.05,1110,32,find the wool scarf for Yuki for me,0,1
+1,learned,pair,0.05,1110,33,please locate the satin sash for Omar,0,-1
+1,learned,offset,0.0,1112,0,please locate the satin patch for Leon,-1,0
+1,learned,offset,0.0,1112,3,please locate the denim patch for Elise,-1,0
+1,learned,offset,0.0,1112,5,check the satin sash for Hana please,-1,0
+1,learned,offset,0.05,1107,0,where is the linen sash for Fiona now,1,0
+1,learned,offset,0.05,1107,6,check the wool sash for Omar please,1,0
+1,learned,offset,0.05,1107,18,where is the satin sash for Nora now,1,0
+1,learned,dense,0.0,1105,4,where is the satin patch for Leon now,-1,0
+1,learned,dense,0.0,1105,12,check the denim sash for Dara please,1,0
+1,learned,dense,0.0,1105,32,please locate the linen scarf for Dara,0,-1
+1,learned,dense,0.05,1103,30,check the satin sash for Saul please,0,-1
+1,learned,dense,0.05,1103,31,check the satin scarf for Elise please,0,-1
+1,learned,dense,0.05,1103,33,where is the denim scarf for Dara now,0,-1
+1,learned,delta,0.0,1110,26,check the wool sash for Zoya please,-1,0
+1,learned,delta,0.0,1110,27,please locate the linen sash for Elise,1,0
+1,learned,delta,0.0,1110,29,where is the linen sash for Hana now,-1,0
+1,learned,delta,0.05,1110,26,check the wool sash for Zoya please,-1,0
+1,learned,delta,0.05,1110,27,please locate the linen sash for Elise,1,0
+1,learned,delta,0.05,1110,29,where is the linen sash for Hana now,-1,0
+1,learned,gate,0.0,1110,26,check the wool sash for Zoya please,-1,0
+1,learned,gate,0.0,1110,27,please locate the linen sash for Elise,1,0
+1,learned,gate,0.0,1110,32,find the wool scarf for Yuki for me,0,1
+1,learned,gate,0.05,1115,13,where is the denim patch for Dara now,-1,0
+1,learned,gate,0.05,1115,14,check the denim sash for Remi please,1,0
+1,learned,gate,0.05,1115,22,find the satin patch for Fiona for me,1,0
+1,learned,slot,0.0,1103,30,check the satin sash for Saul please,0,-1
+1,learned,slot,0.0,1103,31,check the satin scarf for Elise please,0,-1
+1,learned,slot,0.0,1103,33,where is the denim scarf for Dara now,0,-1
+1,learned,slot,0.05,1103,30,check the satin sash for Saul please,0,-1
+1,learned,slot,0.05,1103,31,check the satin scarf for Elise please,0,-1
+1,learned,slot,0.05,1103,33,where is the denim scarf for Dara now,0,-1
+1,learned,short,0.0,1103,30,check the satin sash for Saul please,0,-1
+1,learned,short,0.0,1103,31,check the satin scarf for Elise please,0,-1
+1,learned,short,0.0,1103,33,where is the denim scarf for Dara now,0,-1
+1,learned,short,0.05,1103,30,check the satin sash for Saul please,0,-1
+1,learned,short,0.05,1103,31,check the satin scarf for Elise please,0,-1
+1,learned,short,0.05,1103,33,where is the denim scarf for Dara now,0,-1
+1,learned,recent,0.0,1103,30,check the satin sash for Saul please,0,-1
+1,learned,recent,0.0,1103,31,check the satin scarf for Elise please,0,-1
+1,learned,recent,0.0,1103,33,where is the denim scarf for Dara now,0,-1
+1,learned,recent,0.05,1103,30,check the satin sash for Saul please,0,-1
+1,learned,recent,0.05,1103,31,check the satin scarf for Elise please,0,-1
+1,learned,recent,0.05,1103,33,where is the denim scarf for Dara now,0,-1
+1,learned,exact,0.0,1103,30,check the satin sash for Saul please,0,-1
+1,learned,exact,0.0,1103,31,check the satin scarf for Elise please,0,-1
+1,learned,exact,0.0,1103,33,where is the denim scarf for Dara now,0,-1
+1,learned,exact,0.05,1103,30,check the satin sash for Saul please,0,-1
+1,learned,exact,0.05,1103,31,check the satin scarf for Elise please,0,-1
+1,learned,exact,0.05,1103,33,where is the denim scarf for Dara now,0,-1
+1,canonical,outer,0.0,1110,27,please locate the linen sash for Elise,1,0
+1,canonical,outer,0.0,1110,31,where is the wool sash for Elise now,0,1
+1,canonical,outer,0.0,1110,48,check the wool scarf for Elise please if east then check the denim patch for Elise please otherwise where is the linen sash for Elise now,1,0
+1,canonical,outer,0.05,1110,27,please locate the linen sash for Elise,1,0
+1,canonical,outer,0.05,1110,48,check the wool scarf for Elise please if east then check the denim patch for Elise please otherwise where is the linen sash for Elise now,1,0
+1,canonical,outer,0.05,1110,50,please locate the denim sash for Felix if east then find the linen sash for Hana for me otherwise find the linen sash for Elise for me,1,0
+1,canonical,triple,0.0,1108,37,please locate the linen scarf for Nora,0,1
+1,canonical,triple,0.05,1103,26,please locate the linen patch for Remi,1,0
+1,canonical,triple,0.05,1103,48,find the linen patch for Remi for me if east then check the denim patch for Zoya please otherwise check the wool patch for Elise please,1,0
+1,canonical,pair,0.0,1109,13,where is the satin scarf for Saul now,1,0
+1,canonical,pair,0.0,1109,27,where is the denim sash for Fiona now,1,0
+1,canonical,pair,0.0,1109,29,check the linen sash for Leon please,-1,0
+1,canonical,pair,0.05,1110,27,please locate the linen sash for Elise,1,0
+1,canonical,pair,0.05,1110,33,please locate the satin sash for Omar,0,-1
+1,canonical,pair,0.05,1110,48,check the wool scarf for Elise please if east then check the denim patch for Elise please otherwise where is the linen sash for Elise now,1,0
+1,canonical,offset,0.0,1111,5,find the denim sash for Nora for me,-1,0
+1,canonical,offset,0.0,1111,26,please locate the satin sash for Leon,1,0
+1,canonical,offset,0.0,1111,30,where is the wool patch for Zoya now,0,1
+1,canonical,offset,0.05,1111,5,find the denim sash for Nora for me,-1,0
+1,canonical,offset,0.05,1111,26,please locate the satin sash for Leon,1,0
+1,canonical,offset,0.05,1111,30,where is the wool patch for Zoya now,0,1
+1,canonical,dense,0.0,1112,32,find the linen patch for Leon for me,0,1
+1,canonical,dense,0.05,1116,39,find the linen scarf for Zoya for me,0,1
+1,canonical,delta,0.0,1116,4,please locate the linen patch for Fiona,-1,0
+1,canonical,delta,0.0,1116,30,check the denim scarf for Felix please,0,1
+1,canonical,delta,0.0,1116,32,where is the denim patch for Zoya now,0,-1
+1,canonical,delta,0.05,1110,26,check the wool sash for Zoya please,-1,0
+1,canonical,delta,0.05,1110,27,please locate the linen sash for Elise,1,0
+1,canonical,delta,0.05,1110,29,where is the linen sash for Hana now,-1,0
+1,canonical,gate,0.0,1110,26,check the wool sash for Zoya please,-1,0
+1,canonical,gate,0.0,1110,27,please locate the linen sash for Elise,1,0
+1,canonical,gate,0.0,1110,29,where is the linen sash for Hana now,-1,0
+1,canonical,gate,0.05,1110,26,check the wool sash for Zoya please,-1,0
+1,canonical,gate,0.05,1110,27,please locate the linen sash for Elise,1,0
+1,canonical,gate,0.05,1110,29,where is the linen sash for Hana now,-1,0
+1,canonical,slot,0.0,1104,30,where is the satin scarf for Leon now,0,-1
+1,canonical,short,0.05,1113,0,find the denim sash for Fiona for me,1,0
+1,canonical,short,0.05,1113,53,check the denim sash for Fiona please if east then where is the satin sash for Elise now otherwise where is the denim scarf for Dara now,1,0
+1,canonical,recent,0.0,1107,36,please locate the wool patch for Felix,0,1
+2,raw,outer,0.0,1103,0,where is the linen sash for Dara now,1,-1
+2,raw,outer,0.0,1103,2,check the linen scarf for Remi please,1,0
+2,raw,outer,0.0,1103,4,check the denim patch for Yuki please,-1,0
+2,raw,outer,0.05,1104,0,please locate the linen sash for Leon,-1,1
+2,raw,outer,0.05,1104,1,check the wool patch for Hana please,1,-1
+2,raw,outer,0.05,1104,2,check the linen scarf for Zoya please,-1,0
+2,raw,triple,0.0,1107,0,where is the linen sash for Fiona now,1,-1
+2,raw,triple,0.0,1107,1,check the denim sash for Hana please,-1,0
+2,raw,triple,0.0,1107,2,find the denim sash for Fiona for me,1,-1
+2,raw,triple,0.05,1113,0,find the denim sash for Fiona for me,1,0
+2,raw,triple,0.05,1113,1,where is the satin patch for Elise now,-1,1
+2,raw,triple,0.05,1113,2,find the denim scarf for Dara for me,-1,0
+2,raw,pair,0.0,1107,0,where is the linen sash for Fiona now,1,-1
+2,raw,pair,0.0,1107,1,check the denim sash for Hana please,-1,0
+2,raw,pair,0.0,1107,2,find the denim sash for Fiona for me,1,-1
+2,raw,pair,0.05,1101,0,find the denim patch for Yuki for me,1,-1
+2,raw,pair,0.05,1101,1,find the satin scarf for Elise for me,1,0
+2,raw,pair,0.05,1101,2,where is the linen sash for Elise now,1,0
+2,raw,offset,0.0,1107,0,where is the linen sash for Fiona now,1,-1
+2,raw,offset,0.0,1107,1,check the denim sash for Hana please,-1,1
+2,raw,offset,0.0,1107,2,find the denim sash for Fiona for me,1,-1
+2,raw,offset,0.05,1107,0,where is the linen sash for Fiona now,1,-1
+2,raw,offset,0.05,1107,1,check the denim sash for Hana please,-1,1
+2,raw,offset,0.05,1107,2,find the denim sash for Fiona for me,1,-1
+2,raw,dense,0.0,1112,1,where is the satin scarf for Dara now,1,0
+2,raw,dense,0.0,1112,2,find the denim patch for Remi for me,-1,0
+2,raw,dense,0.0,1112,3,please locate the denim patch for Elise,-1,0
+2,raw,dense,0.05,1112,0,please locate the satin patch for Leon,-1,0
+2,raw,dense,0.05,1112,1,where is the satin scarf for Dara now,1,0
+2,raw,dense,0.05,1112,2,find the denim patch for Remi for me,-1,0
+2,raw,delta,0.0,1104,0,please locate the linen sash for Leon,-1,1
+2,raw,delta,0.0,1104,1,check the wool patch for Hana please,1,0
+2,raw,delta,0.0,1104,2,check the linen scarf for Zoya please,-1,0
+2,raw,delta,0.05,1104,0,please locate the linen sash for Leon,-1,1
+2,raw,delta,0.05,1104,1,check the wool patch for Hana please,1,-1
+2,raw,delta,0.05,1104,2,check the linen scarf for Zoya please,-1,0
+2,raw,gate,0.0,1104,0,please locate the linen sash for Leon,-1,1
+2,raw,gate,0.0,1104,1,check the wool patch for Hana please,1,0
+2,raw,gate,0.0,1104,2,check the linen scarf for Zoya please,-1,0
+2,raw,gate,0.05,1104,0,please locate the linen sash for Leon,-1,0
+2,raw,gate,0.05,1104,1,check the wool patch for Hana please,1,-1
+2,raw,gate,0.05,1104,2,check the linen scarf for Zoya please,-1,0
+2,raw,slot,0.0,1111,1,check the wool scarf for Felix please,-1,0
+2,raw,slot,0.0,1111,2,where is the satin scarf for Saul now,-1,0
+2,raw,slot,0.0,1111,3,find the denim scarf for Leon for me,-1,0
+2,raw,slot,0.05,1116,0,find the satin sash for Fiona for me,1,0
+2,raw,slot,0.05,1116,1,check the linen scarf for Fiona please,-1,0
+2,raw,slot,0.05,1116,2,check the wool sash for Hana please,-1,0
+2,raw,short,0.0,1111,0,where is the denim patch for Zoya now,1,-1
+2,raw,short,0.0,1111,1,check the wool scarf for Felix please,-1,0
+2,raw,short,0.0,1111,2,where is the satin scarf for Saul now,-1,0
+2,raw,short,0.05,1101,0,find the denim patch for Yuki for me,1,0
+2,raw,short,0.05,1101,1,find the satin scarf for Elise for me,1,0
+2,raw,short,0.05,1101,2,where is the linen sash for Elise now,1,-1
+2,raw,recent,0.0,1116,1,check the linen scarf for Fiona please,-1,1
+2,raw,recent,0.0,1116,2,check the wool sash for Hana please,-1,1
+2,raw,recent,0.0,1116,4,please locate the linen patch for Fiona,-1,1
+2,raw,recent,0.05,1116,1,check the linen scarf for Fiona please,-1,1
+2,raw,recent,0.05,1116,2,check the wool sash for Hana please,-1,1
+2,raw,recent,0.05,1116,4,please locate the linen patch for Fiona,-1,1
+2,raw,exact,0.0,1101,0,find the denim patch for Yuki for me,1,0
+2,raw,exact,0.0,1101,1,find the satin scarf for Elise for me,1,0
+2,raw,exact,0.0,1101,2,where is the linen sash for Elise now,1,0
+2,raw,exact,0.05,1101,0,find the denim patch for Yuki for me,1,0
+2,raw,exact,0.05,1101,1,find the satin scarf for Elise for me,1,0
+2,raw,exact,0.05,1101,2,where is the linen sash for Elise now,1,0
+2,center,outer,0.0,1103,0,where is the linen sash for Dara now,1,0
+2,center,outer,0.0,1103,2,check the linen scarf for Remi please,1,-1
+2,center,outer,0.0,1103,4,check the denim patch for Yuki please,-1,0
+2,center,outer,0.05,1113,1,where is the satin patch for Elise now,-1,1
+2,center,outer,0.05,1113,2,find the denim scarf for Dara for me,-1,0
+2,center,outer,0.05,1113,3,check the denim patch for Nora please,1,-1
+2,center,triple,0.0,1108,0,find the denim sash for Omar for me,1,0
+2,center,triple,0.0,1108,1,please locate the wool scarf for Felix,1,0
+2,center,triple,0.0,1108,2,where is the satin scarf for Hana now,-1,0
+2,center,triple,0.05,1108,0,find the denim sash for Omar for me,1,0
+2,center,triple,0.05,1108,1,please locate the wool scarf for Felix,1,0
+2,center,triple,0.05,1108,2,where is the satin scarf for Hana now,-1,0
+2,center,pair,0.0,1110,0,please locate the denim scarf for Nora,1,0
+2,center,pair,0.0,1110,1,please locate the wool patch for Felix,-1,0
+2,center,pair,0.0,1110,2,check the satin patch for Saul please,1,-1
+2,center,pair,0.05,1109,0,check the wool patch for Felix please,1,-1
+2,center,pair,0.05,1109,2,find the wool scarf for Omar for me,-1,0
+2,center,pair,0.05,1109,3,where is the wool patch for Yuki now,1,0
+2,center,offset,0.0,1103,0,where is the linen sash for Dara now,1,-1
+2,center,offset,0.0,1103,1,find the linen scarf for Zoya for me,-1,0
+2,center,offset,0.0,1103,2,check the linen scarf for Remi please,1,0
+2,center,offset,0.05,1103,0,where is the linen sash for Dara now,1,-1
+2,center,offset,0.05,1103,2,check the linen scarf for Remi please,1,0
+2,center,offset,0.05,1103,4,check the denim patch for Yuki please,-1,1
+2,center,dense,0.0,1108,0,find the denim sash for Omar for me,1,0
+2,center,dense,0.0,1108,1,please locate the wool scarf for Felix,1,0
+2,center,dense,0.0,1108,2,where is the satin scarf for Hana now,-1,0
+2,center,dense,0.05,1108,1,please locate the wool scarf for Felix,1,0
+2,center,dense,0.05,1108,2,where is the satin scarf for Hana now,-1,1
+2,center,dense,0.05,1108,3,find the linen patch for Leon for me,-1,1
+2,center,delta,0.0,1116,0,find the satin sash for Fiona for me,1,0
+2,center,delta,0.0,1116,1,check the linen scarf for Fiona please,-1,0
+2,center,delta,0.0,1116,2,check the wool sash for Hana please,-1,1
+2,center,delta,0.05,1105,0,where is the wool sash for Zoya now,-1,0
+2,center,delta,0.05,1105,1,check the satin patch for Fiona please,1,0
+2,center,delta,0.05,1105,2,check the satin patch for Hana please,1,-1
+2,center,gate,0.0,1103,0,where is the linen sash for Dara now,1,0
+2,center,gate,0.0,1103,1,find the linen scarf for Zoya for me,-1,0
+2,center,gate,0.0,1103,2,check the linen scarf for Remi please,1,-1
+2,center,gate,0.05,1103,0,where is the linen sash for Dara now,1,0
+2,center,gate,0.05,1103,1,find the linen scarf for Zoya for me,-1,0
+2,center,gate,0.05,1103,2,check the linen scarf for Remi please,1,-1
+2,center,slot,0.0,1109,0,check the wool patch for Felix please,1,-1
+2,center,slot,0.0,1109,1,please locate the denim sash for Nora,-1,1
+2,center,slot,0.0,1109,2,find the wool scarf for Omar for me,-1,0
+2,center,slot,0.05,1105,1,check the satin patch for Fiona please,1,0
+2,center,slot,0.05,1105,2,check the satin patch for Hana please,1,-1
+2,center,slot,0.05,1105,3,check the satin patch for Saul please,1,-1
+2,center,short,0.0,1103,0,where is the linen sash for Dara now,1,0
+2,center,short,0.0,1103,2,check the linen scarf for Remi please,1,0
+2,center,short,0.0,1103,3,check the wool patch for Elise please,-1,0
+2,center,short,0.05,1101,0,find the denim patch for Yuki for me,1,0
+2,center,short,0.05,1101,1,find the satin scarf for Elise for me,1,0
+2,center,short,0.05,1101,2,where is the linen sash for Elise now,1,-1
+2,center,recent,0.0,1105,2,check the satin patch for Hana please,1,-1
+2,center,recent,0.0,1105,3,check the satin patch for Saul please,1,-1
+2,center,recent,0.0,1105,4,where is the satin patch for Leon now,-1,0
+2,center,recent,0.05,1105,2,check the satin patch for Hana please,1,-1
+2,center,recent,0.05,1105,3,check the satin patch for Saul please,1,-1
+2,center,recent,0.05,1105,4,where is the satin patch for Leon now,-1,0
+2,center,exact,0.0,1101,0,find the denim patch for Yuki for me,1,0
+2,center,exact,0.0,1101,1,find the satin scarf for Elise for me,1,0
+2,center,exact,0.0,1101,2,where is the linen sash for Elise now,1,0
+2,center,exact,0.05,1101,0,find the denim patch for Yuki for me,1,0
+2,center,exact,0.05,1101,1,find the satin scarf for Elise for me,1,0
+2,center,exact,0.05,1101,2,where is the linen sash for Elise now,1,0
+2,learned,outer,0.0,1110,27,please locate the linen sash for Elise,1,0
+2,learned,outer,0.0,1110,31,where is the wool sash for Elise now,0,1
+2,learned,outer,0.0,1110,48,check the wool scarf for Elise please if east then check the denim patch for Elise please otherwise where is the linen sash for Elise now,1,0
+2,learned,outer,0.05,1110,9,where is the wool patch for Leon now,-1,0
+2,learned,outer,0.05,1110,10,check the denim sash for Felix please,-1,0
+2,learned,outer,0.05,1110,27,please locate the linen sash for Elise,1,0
+2,learned,triple,0.0,1103,26,please locate the linen patch for Remi,1,0
+2,learned,triple,0.0,1103,48,find the linen patch for Remi for me if east then check the denim patch for Zoya please otherwise check the wool patch for Elise please,1,0
+2,learned,triple,0.05,1111,40,find the linen patch for Fiona for me,0,-1
+2,learned,pair,0.0,1109,13,where is the satin scarf for Saul now,1,0
+2,learned,pair,0.0,1109,27,where is the denim sash for Fiona now,1,0
+2,learned,pair,0.0,1109,29,check the linen sash for Leon please,-1,0
+2,learned,pair,0.05,1110,27,please locate the linen sash for Elise,1,0
+2,learned,pair,0.05,1110,33,please locate the satin sash for Omar,0,-1
+2,learned,pair,0.05,1110,48,check the wool scarf for Elise please if east then check the denim patch for Elise please otherwise where is the linen sash for Elise now,1,0
+2,learned,offset,0.0,1111,5,find the denim sash for Nora for me,-1,0
+2,learned,offset,0.0,1111,26,please locate the satin sash for Leon,1,0
+2,learned,offset,0.0,1111,30,where is the wool patch for Zoya now,0,1
+2,learned,offset,0.05,1111,5,find the denim sash for Nora for me,-1,0
+2,learned,offset,0.05,1111,26,please locate the satin sash for Leon,1,0
+2,learned,offset,0.05,1111,30,where is the wool patch for Zoya now,0,1
+2,learned,dense,0.0,1113,29,where is the denim sash for Omar now,-1,0
+2,learned,dense,0.0,1113,49,check the denim sash for Omar please if east then find the wool scarf for Leon for me otherwise check the wool sash for Omar please,-1,0
+2,learned,dense,0.05,1116,39,find the linen scarf for Zoya for me,0,1
+2,learned,delta,0.0,1110,26,check the wool sash for Zoya please,-1,0
+2,learned,delta,0.0,1110,27,please locate the linen sash for Elise,1,0
+2,learned,delta,0.0,1110,29,where is the linen sash for Hana now,-1,0
+2,learned,delta,0.05,1110,26,check the wool sash for Zoya please,-1,0
+2,learned,delta,0.05,1110,27,please locate the linen sash for Elise,1,0
+2,learned,delta,0.05,1110,29,where is the linen sash for Hana now,-1,0
+2,learned,gate,0.0,1110,26,check the wool sash for Zoya please,-1,0
+2,learned,gate,0.0,1110,27,please locate the linen sash for Elise,1,0
+2,learned,gate,0.0,1110,29,where is the linen sash for Hana now,-1,0
+2,learned,gate,0.05,1110,26,check the wool sash for Zoya please,-1,0
+2,learned,gate,0.05,1110,27,please locate the linen sash for Elise,1,0
+2,learned,gate,0.05,1110,29,where is the linen sash for Hana now,-1,0
+2,learned,slot,0.0,1104,30,where is the satin scarf for Leon now,0,-1
+2,learned,short,0.05,1113,0,find the denim sash for Fiona for me,1,0
+2,learned,short,0.05,1113,53,check the denim sash for Fiona please if east then where is the satin sash for Elise now otherwise where is the denim scarf for Dara now,1,0
+2,learned,recent,0.0,1107,36,please locate the wool patch for Felix,0,1
+2,canonical,outer,0.0,1110,27,please locate the linen sash for Elise,1,0
+2,canonical,outer,0.0,1110,31,where is the wool sash for Elise now,0,1
+2,canonical,outer,0.0,1110,48,check the wool scarf for Elise please if east then check the denim patch for Elise please otherwise where is the linen sash for Elise now,1,0
+2,canonical,outer,0.05,1110,27,please locate the linen sash for Elise,1,0
+2,canonical,outer,0.05,1110,48,check the wool scarf for Elise please if east then check the denim patch for Elise please otherwise where is the linen sash for Elise now,1,0
+2,canonical,outer,0.05,1110,50,please locate the denim sash for Felix if east then find the linen sash for Hana for me otherwise find the linen sash for Elise for me,1,0
+2,canonical,triple,0.0,1108,37,please locate the linen scarf for Nora,0,1
+2,canonical,triple,0.05,1103,26,please locate the linen patch for Remi,1,0
+2,canonical,triple,0.05,1103,48,find the linen patch for Remi for me if east then check the denim patch for Zoya please otherwise check the wool patch for Elise please,1,0
+2,canonical,pair,0.0,1109,13,where is the satin scarf for Saul now,1,0
+2,canonical,pair,0.0,1109,27,where is the denim sash for Fiona now,1,0
+2,canonical,pair,0.0,1109,29,check the linen sash for Leon please,-1,0
+2,canonical,pair,0.05,1110,27,please locate the linen sash for Elise,1,0
+2,canonical,pair,0.05,1110,33,please locate the satin sash for Omar,0,-1
+2,canonical,pair,0.05,1110,48,check the wool scarf for Elise please if east then check the denim patch for Elise please otherwise where is the linen sash for Elise now,1,0
+2,canonical,offset,0.0,1111,5,find the denim sash for Nora for me,-1,0
+2,canonical,offset,0.0,1111,26,please locate the satin sash for Leon,1,0
+2,canonical,offset,0.0,1111,30,where is the wool patch for Zoya now,0,1
+2,canonical,offset,0.05,1111,5,find the denim sash for Nora for me,-1,0
+2,canonical,offset,0.05,1111,26,please locate the satin sash for Leon,1,0
+2,canonical,offset,0.05,1111,30,where is the wool patch for Zoya now,0,1
+2,canonical,dense,0.0,1112,32,find the linen patch for Leon for me,0,1
+2,canonical,dense,0.05,1116,39,find the linen scarf for Zoya for me,0,1
+2,canonical,delta,0.0,1116,4,please locate the linen patch for Fiona,-1,0
+2,canonical,delta,0.0,1116,30,check the denim scarf for Felix please,0,1
+2,canonical,delta,0.0,1116,32,where is the denim patch for Zoya now,0,-1
+2,canonical,delta,0.05,1110,26,check the wool sash for Zoya please,-1,0
+2,canonical,delta,0.05,1110,27,please locate the linen sash for Elise,1,0
+2,canonical,delta,0.05,1110,29,where is the linen sash for Hana now,-1,0
+2,canonical,gate,0.0,1110,26,check the wool sash for Zoya please,-1,0
+2,canonical,gate,0.0,1110,27,please locate the linen sash for Elise,1,0
+2,canonical,gate,0.0,1110,29,where is the linen sash for Hana now,-1,0
+2,canonical,gate,0.05,1110,26,check the wool sash for Zoya please,-1,0
+2,canonical,gate,0.05,1110,27,please locate the linen sash for Elise,1,0
+2,canonical,gate,0.05,1110,29,where is the linen sash for Hana now,-1,0
+2,canonical,slot,0.0,1104,30,where is the satin scarf for Leon now,0,-1
+2,canonical,short,0.05,1113,0,find the denim sash for Fiona for me,1,0
+2,canonical,short,0.05,1113,53,check the denim sash for Fiona please if east then where is the satin sash for Elise now otherwise where is the denim scarf for Dara now,1,0
+2,canonical,recent,0.0,1107,36,please locate the wool patch for Felix,0,1
+3,raw,outer,0.0,1101,0,find the patch in denim from Yuki for me,1,-1
+3,raw,outer,0.0,1101,1,find the scarf in satin from Elise for me,1,-1
+3,raw,outer,0.0,1101,2,where is the sash in linen from Elise now,1,0
+3,raw,outer,0.05,1101,0,find the patch in denim from Yuki for me,1,-1
+3,raw,outer,0.05,1101,1,find the scarf in satin from Elise for me,1,-1
+3,raw,outer,0.05,1101,2,where is the sash in linen from Elise now,1,0
+3,raw,triple,0.0,1101,0,find the patch in denim from Yuki for me,1,-1
+3,raw,triple,0.0,1101,1,find the scarf in satin from Elise for me,1,-1
+3,raw,triple,0.0,1101,2,where is the sash in linen from Elise now,1,0
+3,raw,triple,0.05,1101,0,find the patch in denim from Yuki for me,1,-1
+3,raw,triple,0.05,1101,1,find the scarf in satin from Elise for me,1,-1
+3,raw,triple,0.05,1101,3,where is the patch in denim from Hana now,1,-1
+3,raw,pair,0.0,1107,0,where is the sash in linen from Fiona now,1,-1
+3,raw,pair,0.0,1107,1,check the sash in denim from Hana please,-1,0
+3,raw,pair,0.0,1107,2,find the sash in denim from Fiona for me,1,-1
+3,raw,pair,0.05,1102,0,check the sash in linen from Omar please,1,-1
+3,raw,pair,0.05,1102,1,find the sash in wool from Hana for me,-1,0
+3,raw,pair,0.05,1102,2,where is the patch in wool from Zoya now,1,-1
+3,raw,offset,0.0,1101,0,find the patch in denim from Yuki for me,1,-1
+3,raw,offset,0.0,1101,1,find the scarf in satin from Elise for me,1,-1
+3,raw,offset,0.0,1101,2,where is the sash in linen from Elise now,1,0
+3,raw,offset,0.05,1101,0,find the patch in denim from Yuki for me,1,-1
+3,raw,offset,0.05,1101,1,find the scarf in satin from Elise for me,1,-1
+3,raw,offset,0.05,1101,3,where is the patch in denim from Hana now,1,-1
+3,raw,dense,0.0,1105,0,where is the sash in wool from Zoya now,-1,0
+3,raw,dense,0.0,1105,1,check the patch in satin from Fiona please,1,0
+3,raw,dense,0.0,1105,2,check the patch in satin from Hana please,1,-1
+3,raw,dense,0.05,1105,0,where is the sash in wool from Zoya now,-1,0
+3,raw,dense,0.05,1105,1,check the patch in satin from Fiona please,1,0
+3,raw,dense,0.05,1105,2,check the patch in satin from Hana please,1,-1
+3,raw,delta,0.0,1112,1,where is the scarf in satin from Dara now,1,0
+3,raw,delta,0.0,1112,2,find the patch in denim from Remi for me,-1,0
+3,raw,delta,0.0,1112,3,please locate the patch in denim from Elise,-1,0
+3,raw,delta,0.05,1116,0,find the sash in satin from Fiona for me,1,0
+3,raw,delta,0.05,1116,1,check the scarf in linen from Fiona please,-1,0
+3,raw,delta,0.05,1116,2,check the sash in wool from Hana please,-1,0
+3,raw,gate,0.0,1101,0,find the patch in denim from Yuki for me,1,-1
+3,raw,gate,0.0,1101,1,find the scarf in satin from Elise for me,1,-1
+3,raw,gate,0.0,1101,2,where is the sash in linen from Elise now,1,0
+3,raw,gate,0.05,1116,0,find the sash in satin from Fiona for me,1,0
+3,raw,gate,0.05,1116,1,check the scarf in linen from Fiona please,-1,0
+3,raw,gate,0.05,1116,2,check the sash in wool from Hana please,-1,0
+3,raw,slot,0.0,1113,1,where is the patch in satin from Elise now,-1,1
+3,raw,slot,0.0,1113,2,find the scarf in denim from Dara for me,-1,1
+3,raw,slot,0.0,1113,3,check the patch in denim from Nora please,1,-1
+3,raw,slot,0.05,1101,0,find the patch in denim from Yuki for me,1,-1
+3,raw,slot,0.05,1101,1,find the scarf in satin from Elise for me,1,-1
+3,raw,slot,0.05,1101,2,where is the sash in linen from Elise now,1,-1
+3,raw,short,0.0,1107,2,find the sash in denim from Fiona for me,1,-1
+3,raw,short,0.0,1107,3,check the scarf in wool from Felix please,1,-1
+3,raw,short,0.0,1107,4,find the scarf in satin from Felix for me,1,-1
+3,raw,short,0.05,1101,0,find the patch in denim from Yuki for me,1,-1
+3,raw,short,0.05,1101,1,find the scarf in satin from Elise for me,1,-1
+3,raw,short,0.05,1101,2,where is the sash in linen from Elise now,1,-1
+3,raw,recent,0.0,1114,1,check the sash in satin from Yuki please,-1,1
+3,raw,recent,0.0,1114,2,find the patch in linen from Leon for me,1,-1
+3,raw,recent,0.0,1114,3,check the scarf in denim from Nora please,1,-1
+3,raw,recent,0.05,1106,2,find the scarf in wool from Leon for me,1,-1
+3,raw,recent,0.05,1106,3,where is the sash in denim from Yuki now,1,-1
+3,raw,recent,0.05,1106,4,please locate the sash in wool from Fiona,-1,1
+3,raw,exact,0.0,1101,0,find the patch in denim from Yuki for me,1,0
+3,raw,exact,0.0,1101,1,find the scarf in satin from Elise for me,1,0
+3,raw,exact,0.0,1101,2,where is the sash in linen from Elise now,1,0
+3,raw,exact,0.05,1101,0,find the patch in denim from Yuki for me,1,0
+3,raw,exact,0.05,1101,1,find the scarf in satin from Elise for me,1,0
+3,raw,exact,0.05,1101,2,where is the sash in linen from Elise now,1,0
+3,center,outer,0.0,1101,1,find the scarf in satin from Elise for me,1,0
+3,center,outer,0.0,1101,2,where is the sash in linen from Elise now,1,-1
+3,center,outer,0.0,1101,3,where is the patch in denim from Hana now,1,-1
+3,center,outer,0.05,1101,1,find the scarf in satin from Elise for me,1,0
+3,center,outer,0.05,1101,2,where is the sash in linen from Elise now,1,-1
+3,center,outer,0.05,1101,3,where is the patch in denim from Hana now,1,-1
+3,center,triple,0.0,1103,0,where is the sash in linen from Dara now,1,-1
+3,center,triple,0.0,1103,1,find the scarf in linen from Zoya for me,-1,1
+3,center,triple,0.0,1103,2,check the scarf in linen from Remi please,1,0
+3,center,triple,0.05,1103,0,where is the sash in linen from Dara now,1,-1
+3,center,triple,0.05,1103,1,find the scarf in linen from Zoya for me,-1,0
+3,center,triple,0.05,1103,2,check the scarf in linen from Remi please,1,-1
+3,center,pair,0.0,1109,0,check the patch in wool from Felix please,1,0
+3,center,pair,0.0,1109,1,please locate the sash in denim from Nora,-1,0
+3,center,pair,0.0,1109,2,find the scarf in wool from Omar for me,-1,1
+3,center,pair,0.05,1101,2,where is the sash in linen from Elise now,1,-1
+3,center,pair,0.05,1101,3,where is the patch in denim from Hana now,1,-1
+3,center,pair,0.05,1101,6,check the patch in denim from Nora please,1,-1
+3,center,offset,0.0,1101,1,find the scarf in satin from Elise for me,1,0
+3,center,offset,0.0,1101,2,where is the sash in linen from Elise now,1,-1
+3,center,offset,0.0,1101,3,where is the patch in denim from Hana now,1,-1
+3,center,offset,0.05,1103,0,where is the sash in linen from Dara now,1,-1
+3,center,offset,0.05,1103,2,check the scarf in linen from Remi please,1,0
+3,center,offset,0.05,1103,4,check the patch in denim from Yuki please,-1,0
+3,center,dense,0.0,1114,0,please locate the sash in wool from Zoya,-1,1
+3,center,dense,0.0,1114,1,check the sash in satin from Yuki please,-1,0
+3,center,dense,0.0,1114,2,find the patch in linen from Leon for me,1,0
+3,center,dense,0.05,1116,0,find the sash in satin from Fiona for me,1,0
+3,center,dense,0.05,1116,1,check the scarf in linen from Fiona please,-1,0
+3,center,dense,0.05,1116,2,check the sash in wool from Hana please,-1,0
+3,center,delta,0.0,1101,1,find the scarf in satin from Elise for me,1,0
+3,center,delta,0.0,1101,2,where is the sash in linen from Elise now,1,0
+3,center,delta,0.0,1101,3,where is the patch in denim from Hana now,1,-1
+3,center,delta,0.05,1101,0,find the patch in denim from Yuki for me,1,0
+3,center,delta,0.05,1101,1,find the scarf in satin from Elise for me,1,0
+3,center,delta,0.05,1101,2,where is the sash in linen from Elise now,1,0
+3,center,gate,0.0,1101,1,find the scarf in satin from Elise for me,1,0
+3,center,gate,0.0,1101,2,where is the sash in linen from Elise now,1,0
+3,center,gate,0.0,1101,3,where is the patch in denim from Hana now,1,-1
+3,center,gate,0.05,1109,0,check the patch in wool from Felix please,1,0
+3,center,gate,0.05,1109,1,please locate the sash in denim from Nora,-1,0
+3,center,gate,0.05,1109,2,find the scarf in wool from Omar for me,-1,1
+3,center,slot,0.0,1103,0,where is the sash in linen from Dara now,1,-1
+3,center,slot,0.0,1103,1,find the scarf in linen from Zoya for me,-1,1
+3,center,slot,0.0,1103,2,check the scarf in linen from Remi please,1,-1
+3,center,slot,0.05,1103,0,where is the sash in linen from Dara now,1,-1
+3,center,slot,0.05,1103,1,find the scarf in linen from Zoya for me,-1,1
+3,center,slot,0.05,1103,2,check the scarf in linen from Remi please,1,-1
+3,center,short,0.0,1110,0,please locate the scarf in denim from Nora,1,-1
+3,center,short,0.0,1110,1,please locate the patch in wool from Felix,-1,0
+3,center,short,0.0,1110,2,check the patch in satin from Saul please,1,-1
+3,center,short,0.05,1113,1,where is the patch in satin from Elise now,-1,1
+3,center,short,0.05,1113,2,find the scarf in denim from Dara for me,-1,1
+3,center,short,0.05,1113,3,check the patch in denim from Nora please,1,0
+3,center,recent,0.0,1112,1,where is the scarf in satin from Dara now,1,0
+3,center,recent,0.0,1112,2,find the patch in denim from Remi for me,-1,1
+3,center,recent,0.0,1112,4,find the scarf in satin from Leon for me,1,0
+3,center,recent,0.05,1112,1,where is the scarf in satin from Dara now,1,0
+3,center,recent,0.05,1112,2,find the patch in denim from Remi for me,-1,0
+3,center,recent,0.05,1112,4,find the scarf in satin from Leon for me,1,0
+3,center,exact,0.0,1101,0,find the patch in denim from Yuki for me,1,0
+3,center,exact,0.0,1101,1,find the scarf in satin from Elise for me,1,0
+3,center,exact,0.0,1101,2,where is the sash in linen from Elise now,1,0
+3,center,exact,0.05,1101,0,find the patch in denim from Yuki for me,1,0
+3,center,exact,0.05,1101,1,find the scarf in satin from Elise for me,1,0
+3,center,exact,0.05,1101,2,where is the sash in linen from Elise now,1,0
+3,learned,outer,0.0,1115,0,please locate the patch in satin from Felix,1,0
+3,learned,outer,0.0,1115,1,check the sash in satin from Hana please,-1,0
+3,learned,outer,0.0,1115,2,check the scarf in linen from Dara please,-1,0
+3,learned,outer,0.05,1115,0,please locate the patch in satin from Felix,1,0
+3,learned,outer,0.05,1115,1,check the sash in satin from Hana please,-1,0
+3,learned,outer,0.05,1115,2,check the scarf in linen from Dara please,-1,0
+3,learned,triple,0.0,1106,0,please locate the sash in satin from Dara,1,0
+3,learned,triple,0.0,1106,1,where is the sash in linen from Elise now,-1,1
+3,learned,triple,0.0,1106,2,find the scarf in wool from Leon for me,1,-1
+3,learned,triple,0.05,1115,0,please locate the patch in satin from Felix,1,-1
+3,learned,triple,0.05,1115,1,check the sash in satin from Hana please,-1,0
+3,learned,triple,0.05,1115,2,check the scarf in linen from Dara please,-1,0
+3,learned,pair,0.0,1116,0,find the sash in satin from Fiona for me,1,0
+3,learned,pair,0.0,1116,1,check the scarf in linen from Fiona please,-1,1
+3,learned,pair,0.0,1116,4,please locate the patch in linen from Fiona,-1,0
+3,learned,pair,0.05,1115,1,check the sash in satin from Hana please,-1,1
+3,learned,pair,0.05,1115,2,check the scarf in linen from Dara please,-1,0
+3,learned,pair,0.05,1115,4,where is the sash in denim from Saul now,-1,0
+3,learned,offset,0.0,1115,0,please locate the patch in satin from Felix,1,0
+3,learned,offset,0.0,1115,1,check the sash in satin from Hana please,-1,0
+3,learned,offset,0.0,1115,2,check the scarf in linen from Dara please,-1,0
+3,learned,offset,0.05,1106,0,please locate the sash in satin from Dara,1,0
+3,learned,offset,0.05,1106,1,where is the sash in linen from Elise now,-1,0
+3,learned,offset,0.05,1106,4,please locate the sash in wool from Fiona,-1,1
+3,learned,dense,0.0,1115,0,please locate the patch in satin from Felix,1,0
+3,learned,dense,0.0,1115,1,check the sash in satin from Hana please,-1,0
+3,learned,dense,0.0,1115,3,check the scarf in wool from Saul please,1,0
+3,learned,dense,0.05,1115,0,please locate the patch in satin from Felix,1,0
+3,learned,dense,0.05,1115,1,check the sash in satin from Hana please,-1,0
+3,learned,dense,0.05,1115,3,check the scarf in wool from Saul please,1,0
+3,learned,delta,0.0,1115,0,please locate the patch in satin from Felix,1,0
+3,learned,delta,0.0,1115,1,check the sash in satin from Hana please,-1,0
+3,learned,delta,0.0,1115,2,check the scarf in linen from Dara please,-1,0
+3,learned,delta,0.05,1115,0,please locate the patch in satin from Felix,1,0
+3,learned,delta,0.05,1115,1,check the sash in satin from Hana please,-1,0
+3,learned,delta,0.05,1115,2,check the scarf in linen from Dara please,-1,0
+3,learned,gate,0.0,1106,0,please locate the sash in satin from Dara,1,0
+3,learned,gate,0.0,1106,1,where is the sash in linen from Elise now,-1,0
+3,learned,gate,0.0,1106,2,find the scarf in wool from Leon for me,1,0
+3,learned,gate,0.05,1115,0,please locate the patch in satin from Felix,1,0
+3,learned,gate,0.05,1115,1,check the sash in satin from Hana please,-1,0
+3,learned,gate,0.05,1115,2,check the scarf in linen from Dara please,-1,0
+3,learned,slot,0.0,1115,0,please locate the patch in satin from Felix,1,0
+3,learned,slot,0.0,1115,1,check the sash in satin from Hana please,-1,0
+3,learned,slot,0.0,1115,2,check the scarf in linen from Dara please,-1,0
+3,learned,slot,0.05,1115,0,please locate the patch in satin from Felix,1,0
+3,learned,slot,0.05,1115,1,check the sash in satin from Hana please,-1,0
+3,learned,slot,0.05,1115,2,check the scarf in linen from Dara please,-1,0
+3,learned,short,0.0,1115,0,please locate the patch in satin from Felix,1,0
+3,learned,short,0.0,1115,1,check the sash in satin from Hana please,-1,0
+3,learned,short,0.0,1115,2,check the scarf in linen from Dara please,-1,0
+3,learned,short,0.05,1115,0,please locate the patch in satin from Felix,1,0
+3,learned,short,0.05,1115,1,check the sash in satin from Hana please,-1,0
+3,learned,short,0.05,1115,2,check the scarf in linen from Dara please,-1,0
+3,learned,recent,0.0,1115,0,please locate the patch in satin from Felix,1,-1
+3,learned,recent,0.0,1115,1,check the sash in satin from Hana please,-1,0
+3,learned,recent,0.0,1115,5,check the scarf in denim from Nora please,1,0
+3,learned,recent,0.05,1109,0,check the patch in wool from Felix please,1,0
+3,learned,recent,0.05,1109,1,please locate the sash in denim from Nora,-1,0
+3,learned,recent,0.05,1109,2,find the scarf in wool from Omar for me,-1,0
+3,learned,exact,0.0,1115,0,please locate the patch in satin from Felix,1,0
+3,learned,exact,0.0,1115,1,check the sash in satin from Hana please,-1,0
+3,learned,exact,0.0,1115,2,check the scarf in linen from Dara please,-1,0
+3,learned,exact,0.05,1115,0,please locate the patch in satin from Felix,1,0
+3,learned,exact,0.05,1115,1,check the sash in satin from Hana please,-1,0
+3,learned,exact,0.05,1115,2,check the scarf in linen from Dara please,-1,0
+3,canonical,outer,0.0,1110,27,please locate the sash in linen from Elise,1,0
+3,canonical,outer,0.0,1110,31,where is the sash in wool from Elise now,0,1
+3,canonical,outer,0.0,1110,48,check the scarf in wool from Elise please if east then check the patch in denim from Elise please otherwise where is the sash in linen from Elise now,1,0
+3,canonical,outer,0.05,1110,27,please locate the sash in linen from Elise,1,0
+3,canonical,outer,0.05,1110,48,check the scarf in wool from Elise please if east then check the patch in denim from Elise please otherwise where is the sash in linen from Elise now,1,0
+3,canonical,outer,0.05,1110,50,please locate the sash in denim from Felix if east then find the sash in linen from Hana for me otherwise find the sash in linen from Elise for me,1,0
+3,canonical,triple,0.0,1108,37,please locate the scarf in linen from Nora,0,1
+3,canonical,triple,0.05,1103,26,please locate the patch in linen from Remi,1,0
+3,canonical,triple,0.05,1103,48,find the patch in linen from Remi for me if east then check the patch in denim from Zoya please otherwise check the patch in wool from Elise please,1,0
+3,canonical,pair,0.0,1109,13,where is the scarf in satin from Saul now,1,0
+3,canonical,pair,0.0,1109,27,where is the sash in denim from Fiona now,1,0
+3,canonical,pair,0.0,1109,29,check the sash in linen from Leon please,-1,0
+3,canonical,pair,0.05,1110,27,please locate the sash in linen from Elise,1,0
+3,canonical,pair,0.05,1110,33,please locate the sash in satin from Omar,0,-1
+3,canonical,pair,0.05,1110,48,check the scarf in wool from Elise please if east then check the patch in denim from Elise please otherwise where is the sash in linen from Elise now,1,0
+3,canonical,offset,0.0,1111,5,find the sash in denim from Nora for me,-1,0
+3,canonical,offset,0.0,1111,26,please locate the sash in satin from Leon,1,0
+3,canonical,offset,0.0,1111,30,where is the patch in wool from Zoya now,0,1
+3,canonical,offset,0.05,1111,5,find the sash in denim from Nora for me,-1,0
+3,canonical,offset,0.05,1111,26,please locate the sash in satin from Leon,1,0
+3,canonical,offset,0.05,1111,30,where is the patch in wool from Zoya now,0,1
+3,canonical,dense,0.0,1112,32,find the patch in linen from Leon for me,0,1
+3,canonical,dense,0.05,1116,39,find the scarf in linen from Zoya for me,0,1
+3,canonical,delta,0.0,1116,4,please locate the patch in linen from Fiona,-1,0
+3,canonical,delta,0.0,1116,30,check the scarf in denim from Felix please,0,1
+3,canonical,delta,0.0,1116,32,where is the patch in denim from Zoya now,0,-1
+3,canonical,delta,0.05,1110,26,check the sash in wool from Zoya please,-1,0
+3,canonical,delta,0.05,1110,27,please locate the sash in linen from Elise,1,0
+3,canonical,delta,0.05,1110,29,where is the sash in linen from Hana now,-1,0
+3,canonical,gate,0.0,1110,26,check the sash in wool from Zoya please,-1,0
+3,canonical,gate,0.0,1110,27,please locate the sash in linen from Elise,1,0
+3,canonical,gate,0.0,1110,29,where is the sash in linen from Hana now,-1,0
+3,canonical,gate,0.05,1110,26,check the sash in wool from Zoya please,-1,0
+3,canonical,gate,0.05,1110,27,please locate the sash in linen from Elise,1,0
+3,canonical,gate,0.05,1110,29,where is the sash in linen from Hana now,-1,0
+3,canonical,slot,0.0,1104,30,where is the scarf in satin from Leon now,0,-1
+3,canonical,short,0.05,1113,0,find the sash in denim from Fiona for me,1,0
+3,canonical,short,0.05,1113,53,check the sash in denim from Fiona please if east then where is the sash in satin from Elise now otherwise where is the scarf in denim from Dara now,1,0
+3,canonical,recent,0.0,1107,36,please locate the patch in wool from Felix,0,1

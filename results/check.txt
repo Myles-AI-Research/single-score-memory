@@ -1,0 +1,4 @@
+240 configurations, accepted 44 orders visited 3376 reads 4964851
+signed spectrum -17/512 3/256 -1/32 5/256 17/512
+50000 stable writes, no error, final state (-4, 0, -1)
+alternate insert/delete, first non-strict blank after 4 cycles, score 8 /25
