@@ -1,8 +1,10 @@
 # Sharp Capacity of Single-Score Memory with Noisy Queries
 
-A clerk moves one scarf several times. A later question uses a different description. Can a memory still find a second scarf and recognize that a third was never entered? Adding all records into a single vector makes edits cheap. Enough small responses from unrelated objects can add up to a confident false answer.
+A clerk moves a scarf twice, then someone asks about it using different words. Can a memory give its latest location, still find a second scarf and recognize that a third was never entered? Adding all records into a single vector makes edits cheap. Enough small responses from unrelated objects can add up to a confident false answer.
 
-[Read the paper](paper.pdf) · [English source](paper.typ) · [Proof scope](Verification.md) · [Experiment protocol](Protocol.md) · [Methods and costs](Methods.md)
+[Read the paper](paper.pdf) · [LaTeX source](paper.tex) · [PDF build](BUILD.md) · [Proof scope](Verification.md) · [Experiment protocol](Protocol.md) · [Methods and costs](Methods.md)
+
+**Version 1.2.0** retypesets all 21 sections in the official JMLR preprint style and adds a linked bibliography. The theorem numbers, proofs, experimental records and Lean coverage are unchanged. The [previous edition](https://github.com/Myles-Li/single-score-memory/releases/tag/v1.1.0) remains available.
 
 ## Result
 
@@ -24,7 +26,7 @@ Sections 20 and 21 give a preflight check for two exact square kernels using equ
 
 ## Reproduce
 
-Version 1.1.0. Run in an extracted copy, with Python optimization disabled. No model downloads or accelerator are involved. The reference data run used CPython 3.13.7, NumPy 2.3.2 and one CPU thread. Use a separate environment with [requirements.txt](requirements.txt). The manifest check alone uses just Python.
+Version 1.2.0. Run in an extracted copy, with Python optimization disabled. No model downloads or accelerator are involved. The reference data run used CPython 3.13.7, NumPy 2.3.2 and one CPU thread. Use a separate environment with [requirements.txt](requirements.txt). The manifest check alone uses just Python.
 
 ```sh
 python -B verify.py manifest
@@ -50,11 +52,20 @@ Compare with [results/lean.txt](results/lean.txt). Append [Finite.lean](Finite.l
 
 ## Paper build
 
-Use [requirements-build.txt](requirements-build.txt) in a separate Python environment (reference interpreter 3.12). In a working copy run `python -B build.py`. It replaces paper.pdf, reports metadata and checks English character ranges and the empty author property. Compare the 21 pages and their links. Font availability and library builds may change PDF bytes. Run the package integrity check on the untouched copy.
+Follow the [build instructions](BUILD.md) in a working copy. The [source](paper.tex) builds a 20-page preprint. With Tectonic and the [build dependencies](requirements-build.txt) installed, run
+
+```sh
+python -B get_style.py
+python -B build.py
+python -B check_pdf.py
+```
+
+The first step obtains and verifies the pinned upstream style. The [legacy source](paper.typ) stays available for comparison. The quick verifier checks the section sequence, cited links and data rows against both editions. The full verifier runs the experiments independently of the paper build.
 
 ## Reuse
 
 - The [MIT license](LICENSE) covers the original Python and Lean source files. Retain its copyright and permission notice in copies or substantial portions. The collective project designation is used for the notice.
-- Original manuscript text, layout and tables in paper.typ and paper.pdf, the Markdown documentation, and original generated records under results where rights apply are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit *Sharp Capacity of Single-Score Memory with Noisy Queries*, version 1.1.0, preserve the source location when supplied, link the license and indicate changes. The manifest and dependency pins are functional metadata.
+- The AI4Math 2.0 starter, build.py and check_pdf.py carry the separate [MIT notice](STYLE-LICENSE). The official JMLR style is obtained separately under its upstream terms. See [provenance and digest](BUILD.md).
+- Original manuscript text and tables in paper.tex, paper.pdf and paper.typ, original Markdown documentation, and original generated records under results where rights apply are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit *Sharp Capacity of Single-Score Memory with Noisy Queries*, [version 1.2.0](https://github.com/Myles-Li/single-score-memory/tree/v1.2.0), preserve the source location, link the license and indicate changes. The manifest and dependency pins are functional metadata.
 - References, underlying third-party works, software dependencies, their output conventions and font resources retain their original terms. No third-party source tree, corpus, weights or standalone fonts are distributed. The PDF includes font subsets from its typesetting stack. The project licenses do not relicense those resources or confer rights in third-party material. Outside source links are citations.
 - Development, writing and checking used OpenAI Codex. The material is provided for inspection and replication. It carries no external endorsement or peer-review claim.

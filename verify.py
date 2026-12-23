@@ -14,10 +14,10 @@ def integrity():
         assert p.is_file() and p.resolve().is_relative_to(ROOT),name
         assert name not in manifest and sha(p)==h,name
         manifest[name]=h
-    required=set('.gitattributes LICENSE README.md Protocol.md Verification.md Methods.md Memory.lean Finite.lean finite.py certificate.py grid_audit.py check.py inventory.py oracle_check.py profile_run.py summarize.py transfer.py cube.py verify.py build.py paper.pdf paper.typ requirements.txt requirements-build.txt'.split())
+    required=set('.gitattributes LICENSE README.md Protocol.md Verification.md Methods.md Memory.lean Finite.lean finite.py certificate.py grid_audit.py check.py inventory.py oracle_check.py profile_run.py summarize.py transfer.py cube.py verify.py build.py check_pdf.py get_style.py STYLE-LICENSE BUILD.md paper.pdf paper.tex paper.typ requirements.txt requirements-build.txt'.split())
     required.update('results/'+v for v in 'check.txt lean.txt timing.csv combined.txt grid.csv grid_answers.csv bounds.txt loads.csv finite.csv answers.csv cube.csv locked.json summary.csv failures.csv transfer.csv'.split())
     assert set(manifest)==required,(required-set(manifest),set(manifest)-required)
-    for path in ['README.md','Protocol.md','Methods.md','Verification.md']:
+    for path in ['README.md','BUILD.md','Protocol.md','Methods.md','Verification.md']:
         src=Path(path).read_text(encoding='utf8')
         for target in re.findall(r'\]\(([^)]+)\)',src):
             if not target.startswith('https://'): assert Path(target.split('#')[0]).exists(),target
@@ -44,11 +44,23 @@ def report():
         assert int(v['hits'])-int(db[v['mode'],v['encoder'],'outer',v['eta']]['hits'])==int(v['fix'])-int(v['hurt'])
     def get(m,e,a,key='hits',eta='0.0'):
         return int(db[str(m),e,a,eta][key])
-    paper=Path('paper.typ').read_text(encoding='utf8')
-    assert not re.search(r'(?i)author\s*:|anonymous|[\u3400-\u9fff]',paper)
+    paper=Path('paper.tex').read_text(encoding='utf8')
+    legacy=Path('paper.typ').read_text(encoding='utf8')
+    assert not re.search(r'(?i)anonymous|[\u3400-\u9fff]',paper)
+    assert re.findall(r'\\author\s*\{([^}]*)\}',paper)==['']
+    assert re.findall(r'pdfauthor\s*=\s*\{([^}]*)\}',paper)==['']
+    assert r'\usepackage[preprint]{jmlr2e}' in paper
+    assert re.findall(r'\\section\{([^}]+)\}',paper)==re.findall(r'^= \d+\. (.*)$',legacy,re.M)
+    assert re.findall(r'\\label\{res:(\d+)\}',paper)==list('123456789')
+    assert re.findall(r'\\label\{tab:(\d+)\}',paper)==list('1234')
+    assert len(re.findall(r'\\bibitem\[',paper))==19
+    assert all('https://arxiv.org/abs/'+v+'}' in paper for v in re.findall(r'#ref\("([^"]+)"\)',legacy))
+    assert all(v+'}' in paper for v in re.findall(r'#link\("([^"]+)"\)',legacy))
     def table(name,nums):
         row=','.join('['+str(v)+']' for v in [name,*nums])
-        assert row in paper,row
+        assert row in legacy,row
+        actual=' & '.join(map(str,[name,*nums]))+r' \\'
+        assert actual in paper.splitlines(),actual
     for a,name in zip('outer pair offset triple dense delta gate slot short recent exact'.split(),
              ['Split outer product','Sampled pairs','Pairs with negative offset','Sampled triples',
               'Dense rehash','Delta','Learned gated Delta','64-bit merging slots','32-bit merging slots',
