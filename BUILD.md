@@ -21,4 +21,4 @@ The build uses a fresh temporary directory and replaces paper.pdf only after com
 
 The [style at commit f413f63](https://github.com/JmlrOrg/jmlr-style-file/blob/f413f638b407af76074813f8f88a82a7a5a81e9d/jmlr2e.sty) has SHA-256 `a430a875d561235951800e4e21d2631e18ddf0b369646ec276f43ea5080f27c3`. The release omits the style file. It retains its upstream notices and terms. [STYLE-LICENSE](STYLE-LICENSE) preserves the MIT notice for the AI4Math 2.0 starter and helpers. The build script sets a fixed default timestamp. The paper, original project code and other material have the separate terms set out in [README](README.md).
 
-For comparison, the [previous source](paper.typ) is unchanged. Its [original build environment and scripts](https://github.com/Myles-Li/single-score-memory/tree/v1.1.0) apply to that edition only.
+For comparison, the [previous source](paper.typ) is unchanged. Its [original build environment and scripts](https://github.com/Myles-AI-Research/single-score-memory/tree/v1.1.0) apply to that edition only.
