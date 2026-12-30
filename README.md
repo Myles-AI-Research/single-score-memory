@@ -4,7 +4,7 @@ A clerk moves a scarf twice, then someone asks about it using different words. C
 
 [Read the paper](paper.pdf) · [LaTeX source](paper.tex) · [PDF build](BUILD.md) · [Proof scope](Verification.md) · [Experiment protocol](Protocol.md) · [Methods and costs](Methods.md)
 
-**Version 1.2.0** retypesets all 21 sections in the official JMLR preprint style and adds a linked bibliography. The theorem numbers, proofs, experimental records and Lean coverage are unchanged. The [previous edition](https://github.com/Myles-Li/single-score-memory/releases/tag/v1.1.0) remains available.
+**Version 1.2.0** retypesets all 21 sections in the official JMLR preprint style and adds a linked bibliography. The theorem numbers, proofs, experimental records and Lean coverage are unchanged. The [previous edition](https://github.com/Myles-AI-Research/single-score-memory/releases/tag/v1.1.0) remains available.
 
 ## Result
 
@@ -66,6 +66,6 @@ The first step obtains and verifies the pinned upstream style. The [legacy sourc
 
 - The [MIT license](LICENSE) covers the original Python and Lean source files. Retain its copyright and permission notice in copies or substantial portions. The collective project designation is used for the notice.
 - The AI4Math 2.0 starter, build.py and check_pdf.py carry the separate [MIT notice](STYLE-LICENSE). The official JMLR style is obtained separately under its upstream terms. See [provenance and digest](BUILD.md).
-- Original manuscript text and tables in paper.tex, paper.pdf and paper.typ, original Markdown documentation, and original generated records under results where rights apply are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit *Sharp Capacity of Single-Score Memory with Noisy Queries*, [version 1.2.0](https://github.com/Myles-Li/single-score-memory/tree/v1.2.0), preserve the source location, link the license and indicate changes. The manifest and dependency pins are functional metadata.
+- Original manuscript text and tables in paper.tex, paper.pdf and paper.typ, original Markdown documentation, and original generated records under results where rights apply are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit *Sharp Capacity of Single-Score Memory with Noisy Queries*, [version 1.2.0](https://github.com/Myles-AI-Research/single-score-memory/tree/v1.2.0), preserve the source location, link the license and indicate changes. The manifest and dependency pins are functional metadata.
 - References, underlying third-party works, software dependencies, their output conventions and font resources retain their original terms. No third-party source tree, corpus, weights or standalone fonts are distributed. The PDF includes font subsets from its typesetting stack. The project licenses do not relicense those resources or confer rights in third-party material. Outside source links are citations.
 - Development, writing and checking used OpenAI Codex. The material is provided for inspection and replication. It carries no external endorsement or peer-review claim.
