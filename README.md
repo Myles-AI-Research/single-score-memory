@@ -1,5 +1,7 @@
 # Sharp Capacity of Single-Score Memory with Noisy Queries
 
+[简体中文](README.zh.md)
+
 A clerk moves a scarf twice, then someone asks about it using different words. Can a memory give its latest location, still find a second scarf and recognize that a third was never entered? Adding all records into a single vector makes edits cheap. Enough small responses from unrelated objects can add up to a confident false answer.
 
 [Read the paper](paper.pdf) · [LaTeX source](paper.tex) · [PDF build](BUILD.md) · [Proof scope](Verification.md) · [Experiment protocol](Protocol.md) · [Methods and costs](Methods.md)
